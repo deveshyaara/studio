@@ -22,9 +22,9 @@ export function LoginForm() {
   const { login } = useAuth();
   const { t } = useTranslation();
 
-  const [email, setEmail] = useState(searchParams.get('email') || 'student@demo.com');
+  const [email, setEmail] = useState(searchParams.get('email') || 'teacher@demo.com');
   const [password, setPassword] = useState('password');
-  const [role, setRole] = useState<UserRole>((searchParams.get('role') as UserRole) || 'student');
+  const [role, setRole] = useState<UserRole>((search_params.get('role') as UserRole) || 'teacher');
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState('');
 

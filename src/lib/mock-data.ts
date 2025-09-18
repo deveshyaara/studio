@@ -1,11 +1,11 @@
 import type { User } from '@/contexts/auth-context';
 
 export const mockUsers: User[] = [
-  { id: '1', name: 'Alia Khan', email: 'alia@example.com', role: 'teacher', avatar: 'https://picsum.photos/seed/avatar1/100/100' },
+  { id: '1', name: 'Alia Khan', email: 'teacher@demo.com', role: 'teacher', avatar: 'https://picsum.photos/seed/avatar1/100/100' },
   { id: '2', name: 'Ben Carter', email: 'ben@example.com', role: 'student', avatar: 'https://picsum.photos/seed/avatar2/100/100' },
   { id: '3', name: 'Chloe Davis', email: 'chloe@example.com', role: 'student', avatar: 'https://picsum.photos/seed/avatar3/100/100' },
   { id: '4', name: 'David Evans', email: 'david@example.com', role: 'student', avatar: 'https://picsum.photos/seed/avatar4/100/100' },
-  { id: '5', name: 'teacher@demo.com', email: 'teacher@demo.com', role: 'teacher', avatar: 'https://picsum.photos/seed/avatar5/100/100' },
+  { id: '5', name: 'teacher@demo.com', email: 'alia@example.com', role: 'teacher', avatar: 'https://picsum.photos/seed/avatar5/100/100' },
   { id: '6', name: 'student@demo.com', email: 'student@demo.com', role: 'student', avatar: 'https://picsum.photos/seed/avatar6/100/100' },
 ];
 
