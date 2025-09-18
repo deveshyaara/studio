@@ -26,6 +26,8 @@ import {
   User,
   PanelLeft,
   Loader2,
+  Users,
+  ClipboardList,
 } from 'lucide-react';
 import { Logo } from '../logo';
 import { Avatar, AvatarFallback, AvatarImage } from '../ui/avatar';
@@ -48,8 +50,10 @@ export function AppSidebar() {
   const navItems = [
     { href: '/dashboard', icon: PanelLeft, label: t('dashboard'), roles: ['student', 'teacher'] },
     { href: '/lessons', icon: BookOpen, label: t('lessons'), roles: ['student', 'teacher'] },
-    { href: '/quizzes', icon: FileText, label: t('quizzes'), roles: ['student', 'teacher'] },
+    { href: '/quizzes', icon: FileText, label: t('quizzes'), roles: ['student'] },
+    { href: '/manage-quizzes', icon: ClipboardList, label: t('manage_quizzes'), roles: ['teacher'] },
     { href: '/progress', icon: BarChart2, label: t('progress_dashboard'), roles: ['student', 'teacher'] },
+    { href: '/class-analytics', icon: Users, label: t('class_analytics'), roles: ['teacher'] },
     { href: '/broadcasts', icon: Radio, label: t('broadcasts_news'), roles: ['student', 'teacher'] },
     { href: '/chat', icon: MessageSquare, label: t('classroom_chat'), roles: ['student', 'teacher'] },
     { href: '/mesh-status', icon: Share2, label: t('mesh_coverage'), roles: ['student', 'teacher'] },

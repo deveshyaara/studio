@@ -9,6 +9,8 @@ const pathToTitleMap: Record<string, TranslationKey> = {
   '/dashboard': 'dashboard',
   '/lessons': 'lessons',
   '/quizzes': 'quizzes',
+  '/manage-quizzes': 'manage_quizzes',
+  '/class-analytics': 'class_analytics',
   '/progress': 'progress_dashboard',
   '/broadcasts': 'broadcasts_news',
   '/chat': 'classroom_chat',

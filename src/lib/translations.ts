@@ -19,8 +19,10 @@ const en = {
   'sending': 'Sending...',
   'error_try_again': 'An error occurred. Please try again.',
   'loading': 'Loading...',
+  'go_to_page': 'Go',
 
   // Login
+  'welcome_back': 'Welcome back',
   'login_title': 'Welcome to LearnSphere',
   'login_subtitle': 'Sign in to continue your learning journey.',
   'email_label': 'Email Address',
@@ -42,6 +44,10 @@ const en = {
   
   // Dashboard
   'quick_access': 'Quick Access',
+
+  // Teacher Dashboard
+  'manage_quizzes': 'Manage Quizzes',
+  'class_analytics': 'Class Analytics',
 
   // Broadcasts
   'broadcast_message_placeholder': 'Type your announcement here...',
