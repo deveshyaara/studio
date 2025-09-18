@@ -1,3 +1,65 @@
+
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "user-avatar-1",
+      "description": "User avatar 1",
+      "imageUrl": "https://picsum.photos/seed/avatar1/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-avatar-2",
+      "description": "User avatar 2",
+      "imageUrl": "https://picsum.photos/seed/avatar2/100/100",
+      "imageHint": "person smiling"
+    },
+    {
+      "id": "user-avatar-3",
+      "description": "User avatar 3",
+      "imageUrl": "https://picsum.photos/seed/avatar3/100/100",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "user-avatar-4",
+      "description": "User avatar 4",
+      "imageUrl": "https://picsum.photos/seed/avatar4/100/100",
+      "imageHint": "man glasses"
+    },
+    {
+      "id": "lesson-thumb-1",
+      "description": "Lesson thumbnail 1",
+      "imageUrl": "https://picsum.photos/seed/lesson1/400/300",
+      "imageHint": "science technology"
+    },
+    {
+      "id": "lesson-thumb-2",
+      "description": "Lesson thumbnail 2",
+      "imageUrl": "https://picsum.photos/seed/lesson2/400/300",
+      "imageHint": "history art"
+    },
+    {
+      "id": "lesson-thumb-3",
+      "description": "Lesson thumbnail 3",
+      "imageUrl": "https://picsum.photos/seed/lesson3/400/300",
+      "imageHint": "math geometry"
+    },
+    {
+      "id": "ar-vr-placeholder",
+      "description": "AR/VR Learning placeholder",
+      "imageUrl": "https://picsum.photos/seed/arvr/800/600",
+      "imageHint": "virtual reality"
+    },
+    {
+      "id": "ai-rec-placeholder",
+      "description": "AI Recommendations placeholder",
+      "imageUrl": "https://picsum.photos/seed/airec/800/600",
+      "imageHint": "artificial intelligence"
+    },
+    {
+      "id": "blockchain-cert-placeholder",
+      "description": "Blockchain Certificate placeholder",
+      "imageUrl": "https://picsum.photos/seed/blockchain/800/600",
+      "imageHint": "digital security"
+    }
+  ]
 }
