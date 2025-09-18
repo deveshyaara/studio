@@ -87,12 +87,10 @@ export function AppSidebar() {
         <SidebarMenu>
           {navItems.filter(item => user && item.roles.includes(user.role)).map((item) => (
             <SidebarMenuItem key={item.href}>
-              <Link href={item.href} passHref legacyBehavior>
-                <SidebarMenuButton asChild isActive={isActive(item.href)} tooltip={item.label}>
-                    <a>
-                        <item.icon />
-                        <span>{item.label}</span>
-                    </a>
+              <Link href={item.href} passHref>
+                <SidebarMenuButton as="a" isActive={isActive(item.href)} tooltip={item.label}>
+                    <item.icon />
+                    <span>{item.label}</span>
                 </SidebarMenuButton>
               </Link>
             </SidebarMenuItem>
@@ -107,12 +105,10 @@ export function AppSidebar() {
            </SidebarMenuItem>
           {futureNavItems.map((item) => (
             <SidebarMenuItem key={item.href}>
-                <Link href={item.href} passHref legacyBehavior>
-                    <SidebarMenuButton asChild isActive={isActive(item.href)} tooltip={item.label}>
-                        <a>
-                            <item.icon />
-                            <span>{item.label}</span>
-                        </a>
+                <Link href={item.href} passHref>
+                    <SidebarMenuButton as="a" isActive={isActive(item.href)} tooltip={item.label}>
+                        <item.icon />
+                        <span>{item.label}</span>
                     </SidebarMenuButton>
                 </Link>
             </SidebarMenuItem>
@@ -125,12 +121,10 @@ export function AppSidebar() {
       <SidebarFooter>
         <SidebarMenu>
           <SidebarMenuItem>
-            <Link href="/settings" passHref legacyBehavior>
-                <SidebarMenuButton asChild isActive={isActive('/settings')} tooltip={t('settings')}>
-                    <a>
-                        <Settings />
-                        <span>{t('settings')}</span>
-                    </a>
+            <Link href="/settings" passHref>
+                <SidebarMenuButton as="a" isActive={isActive('/settings')} tooltip={t('settings')}>
+                    <Settings />
+                    <span>{t('settings')}</span>
                 </SidebarMenuButton>
             </Link>
           </SidebarMenuItem>
