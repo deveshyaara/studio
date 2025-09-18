@@ -27,17 +27,19 @@ export async function moderateBroadcast(input: ModerateBroadcastInput): Promise<
   return moderateBroadcastFlow(input);
 }
 
-const emergencyDetectionTool = ai.defineTool({
-  name: 'emergencyDetection',
-  description: 'Detects if a message contains emergency or dangerous content.',
-  inputSchema: z.object({
-    message: z.string().describe('The message to check for emergency content.'),
-  }),
-  outputSchema: z.object({
-    isEmergency: z.boolean().describe('Whether the message is an actual emergency.'),
-    reason: z.string().describe('The reason for the emergency classification.'),
-  }),
-  async (input) => {
+const emergencyDetectionTool = ai.defineTool(
+  {
+    name: 'emergencyDetection',
+    description: 'Detects if a message contains emergency or dangerous content.',
+    inputSchema: z.object({
+      message: z.string().describe('The message to check for emergency content.'),
+    }),
+    outputSchema: z.object({
+      isEmergency: z.boolean().describe('Whether the message is an actual emergency.'),
+      reason: z.string().describe('The reason for the emergency classification.'),
+    }),
+  },
+  async function (input) {
     // Simulated emergency detection logic
     const message = input.message.toLowerCase();
     const emergencyKeywords = ['emergency', 'danger', 'urgent', 'safety', 'critical'];
@@ -47,8 +49,8 @@ const emergencyDetectionTool = ai.defineTool({
       isEmergency: isEmergency,
       reason: reason,
     };
-  },
-});
+  }
+);
 
 const moderateBroadcastPrompt = ai.definePrompt({
   name: 'moderateBroadcastPrompt',
